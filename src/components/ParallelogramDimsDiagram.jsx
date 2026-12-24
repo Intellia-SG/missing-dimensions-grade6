@@ -5,39 +5,40 @@ export default function ParallelogramDimsDiagram({ base, height, missing = 'none
 
   return (
     <svg
-      viewBox="0 0 280 220"
+      viewBox="0 0 280 236"
       className="shape-dims-diagram"
       role="img"
       aria-label={`Parallelogram with base ${baseLabel} centimeters and height ${heightLabel} centimeters`}
     >
       {/* Parallelogram outline */}
-      <polygon points="80,40 240,40 200,180 40,180" fill="rgba(124,92,191,0.18)" stroke="#7C5CBF" strokeWidth="4" />
+      <polygon points="84,34 244,34 204,174 44,174" fill="rgba(124,92,191,0.22)" stroke="#9C7FD8" strokeWidth="3.5" />
 
       {/* Dashed height guide */}
-      <line x1="80" y1="40" x2="80" y2="180" stroke="#4A90D9" strokeWidth="3" strokeDasharray="6 5" />
-      <rect x="72" y="172" width="16" height="16" fill="none" stroke="#4A90D9" strokeWidth="2" />
+      <line x1="84" y1="34" x2="84" y2="174" stroke="#38BDF8" strokeWidth="3" strokeDasharray="6 5" />
+      <rect x="84" y="158" width="14" height="16" fill="none" stroke="#38BDF8" strokeWidth="2" />
 
       {/* Base label chip */}
       <g>
         <rect
-          x="80" y="188" width="80" height="28" rx="14"
+          x="84" y="182" width="84" height="26" rx="13"
           fill={missing === 'base' ? '#FFF9C4' : '#FF8A50'}
           stroke={missing === 'base' ? '#FFB300' : '#E65C00'}
-          strokeWidth="3" strokeDasharray={missing === 'base' ? '5 4' : 'none'}
+          strokeWidth="2.5" strokeDasharray={missing === 'base' ? '5 4' : 'none'}
         />
-        <text x="120" y="207" textAnchor="middle" className="diagram-num-sm">{baseLabel} cm</text>
+        <text x="126" y="200" textAnchor="middle" className="diagram-num-sm">{baseLabel} cm</text>
       </g>
-      <text x="140" y="16" textAnchor="middle" className="diagram-label">Base</text>
+      <text x="126" y="226" textAnchor="middle" className="diagram-label">Base</text>
 
       {/* Height label chip */}
       <g>
+        <text x="42" y="84" textAnchor="middle" className="diagram-label">Height</text>
         <rect
-          x="0" y="96" width="80" height="28" rx="14"
+          x="4" y="92" width="76" height="26" rx="13"
           fill={missing === 'height' ? '#FFF9C4' : '#4A90D9'}
           stroke={missing === 'height' ? '#FFB300' : '#2E5C8A'}
-          strokeWidth="3" strokeDasharray={missing === 'height' ? '5 4' : 'none'}
+          strokeWidth="2.5" strokeDasharray={missing === 'height' ? '5 4' : 'none'}
         />
-        <text x="40" y="115" textAnchor="middle" className="diagram-num-sm">{heightLabel} cm</text>
+        <text x="42" y="110" textAnchor="middle" className="diagram-num-sm">{heightLabel} cm</text>
       </g>
     </svg>
   );

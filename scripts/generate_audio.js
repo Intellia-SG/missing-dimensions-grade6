@@ -68,10 +68,11 @@ const phrases = [
   { text: "One wrong guess could mean a door that doesn't fit or a fence that's too short!", style: 'thinking' },
   { text: "Hmm, I wonder! A rectangle has a perimeter of 30 centimeters and a length of 9 centimeters. What is its width?", style: 'encouragement' },
   { text: "Try halving the perimeter first!", style: 'thinking' },
-  // STORY — Zara & Milo's Fun Fair Booth
+  // STORY — 3 Sections (A, B, C)
   { text: "Zara and Milo are building a game booth for the school Fun Fair. They know exactly how much fencing they have for the perimeter, and they know one side of the booth — but the other side is a mystery. Before they cut any more wood, they wonder... what is the missing side?", style: 'statement' },
   { text: "Ollie the owl swooped in with a secret every rectangle keeps. If you know the area or the perimeter, and all but one dimension, you can always work backwards to find what's missing! Area equals length times width, so a missing side equals area divided by the side you already know. Perimeter works the same way, just with a different formula.", style: 'statement' },
   { text: "Dimensions can go missing in more than one way, said Ollie. A flat shape like this booth floor uses area — length times width. A fence around the edge uses perimeter. And a box, like a prize crate, uses volume — length times width times height. Whichever shape you're working with, the trick is always the same: work backwards!", style: 'statement' },
+  // CELEBRATION
   { text: "With the missing side found, Zara and Milo finished the booth just in time, and it was the most popular game at the whole Fun Fair! Missing Dimensions — here we come! Your turn now!", style: 'celebration' },
   // SIMULATE
   { text: "Mission one — Booth Builder! Help Zara and Milo snap in the missing side so their game booth has exactly the right area. Let's go!", style: 'statement' },
@@ -86,8 +87,7 @@ const phrases = [
   // PRACTICE — Boss Battle
   { text: "The Boss Battle begins! Answer the questions correctly to defeat the boss and claim your Dimension Master trophy!", style: 'emphasis' },
   { text: "You defeated the boss! The Golden Dimension Trophy is yours!", style: 'celebration' },
-  // INTRO / reserved — not currently narrated on-screen, but pre-generated
-  // for future use (e.g. if IntroScreen narration is wired in later).
+  // INTRO
   { text: "Let's go on a mission to find every missing dimension!", style: 'encouragement' },
 ];
 

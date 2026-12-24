@@ -1,31 +1,54 @@
 // src/features/story/storyScripts/slides.js
+// Story Phase — Strictly 3 Sections (A, B, C), aligned 1-to-1 with
+// Simulate Stations A, B, and C, using the existing pre-generated
+// Alice narration tracks and high-resolution Fun Fair illustrations.
+
+const BASE_URL = import.meta.env.BASE_URL || '/';
+
 export const STORY_SLIDES = [
   {
-    title: "Zara & Milo's Fun Fair Booth 🎪",
-    text: "Zara and Milo are building a rectangular game booth for the school Fun Fair. They know exactly how much fencing they have for the perimeter, and they've already measured one side — but the other side is a mystery. Before they cut any more wood, they wonder... what is the missing side?",
-    highlight: "🤔 What is the missing side of the booth?",
-    answer: null,
-    img: 'assets/story/1.png'
+    section: 'A',
+    panel: 1,
+    title: "Zara & Milo's Fun Fair Booth",
+    text: "Zara and Milo are building a game booth for the school Fun Fair. They know the booth floor area and fencing plan, and they have already measured one side — but the other side is a mystery. Before they cut any more wood or floor mats, they wonder... how can we find the missing side without guessing?",
+    highlight: "Area = Length × Width  →  Missing Side = Area ÷ Known Side",
+    formulaTag: "Section A · Flat Surface & Area",
+    character: "Zara",
+    characterEmoji: "🧑‍🔧",
+    image: `${BASE_URL}assets/story/story_a.png`,
+    imageAlt: "Zara and Milo measuring their Fun Fair game booth frame with a tape measure",
+    imageBg: "#2d1b6b",
+    imageEmoji: "🏗️",
+    bubble: "We know the target area and one side — let's work backwards to find the missing length!"
   },
   {
-    title: 'The Work-Backwards Secret 📐',
-    text: "Ollie the owl swooped in with a secret every rectangle keeps. If you know the area or the perimeter, and all but one dimension, you can always work backwards to find what's missing! Zara measured a perimeter of thirty six centimeters on her model, and one side was ten centimeters.",
-    highlight: '➗ Half the perimeter is 18 cm, so 18 − 10 = 8 cm!',
-    answer: null,
-    img: 'assets/story/2.png'
+    section: 'B',
+    panel: 2,
+    title: "The Work-Backwards Secret",
+    text: "Ollie the Owl swooped in with a secret every rectangle keeps! If you know the area or the perimeter, and all but one dimension, you can always work backwards. Zara measured 36 cm of model perimeter with one 10 cm side: half the perimeter is 18 cm, so the missing side is 18 − 10 = 8 cm!",
+    highlight: "Perimeter = 2 × (L + W)  →  Half Perimeter − Known Side = Missing Side",
+    formulaTag: "Section B · Edges & Perimeter",
+    character: "Ollie the Owl",
+    characterEmoji: "🦉",
+    image: `${BASE_URL}assets/story/story_b.png`,
+    imageAlt: "Ollie the Owl pointing to a glowing rectangle blueprint showing the work-backwards arrow",
+    imageBg: "#1a0f4e",
+    imageEmoji: "📐",
+    bubble: "Half of 36 cm is 18 cm — subtract the 10 cm side and you get 8 cm every time!"
   },
   {
-    title: 'Three Ways Dimensions Go Missing 🧩',
-    text: 'Dimensions can go missing in more than one way, said Ollie. A flat shape like the booth floor uses area — length times width. A fence around the edge uses perimeter — twice the length plus the width. And a box, like a prize crate, uses volume — length times width times height. Whichever shape you\u2019re working with, the trick is always the same: work backwards!',
-    highlight: '🧩 Area = L × W  ·  Perimeter = 2(L + W)  ·  Volume = L × W × H',
-    answer: 'Remember: multiply forwards to find the total, divide backwards to find what\u2019s missing!',
-    img: 'assets/story/3.png'
-  },
-  {
-    title: 'Ready to Open the Booth! 🚀',
-    text: "With the missing side found, Zara and Milo finished the booth just in time, and it was the most popular game at the whole Fun Fair! Every missing dimension has a secret path back to the answer.",
-    highlight: '🎪 Missing Dimensions — here we come!',
-    answer: null,
-    img: 'assets/story/4.png'
-  },
+    section: 'C',
+    panel: 3,
+    title: "Three Ways Dimensions Go Missing",
+    text: "Dimensions can go missing in three real-world ways! A flat booth floor uses Area (L × W). A fence around the outside uses Perimeter (2 × (L + W)). And a 3D prize crate uses Volume (L × W × H). Whichever shape you are building, multiply forwards to get the total, and divide backwards to find what's missing!",
+    highlight: "Area = L × W   ·   Perimeter = 2(L + W)   ·   Volume = L × W × H",
+    formulaTag: "Section C · 3D Space & Volume",
+    character: "Milo",
+    characterEmoji: "🧑",
+    image: `${BASE_URL}assets/story/story_c.png`,
+    imageAlt: "Glowing diagrams of Area floor tiles, Perimeter boundary arrows, and a 3D Volume crate",
+    imageBg: "#160b36",
+    imageEmoji: "📦",
+    bubble: "For a 3D prize crate, divide the total Volume by (Length × Width) to find the Height!"
+  }
 ];
